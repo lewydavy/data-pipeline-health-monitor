@@ -1,0 +1,27 @@
+settings:
+  scheduler_interval_minutes: 1
+
+tables:
+  - schema: "raw"
+    table: "amzn_stock_prices"
+    date_column: "date"  
+    
+  - schema: "raw"
+    table: "asml_stock_prices"
+    date_column: "date"
+
+  - schema: "raw"
+    table: "nbis_stock_prices"
+    date_column: "date"
+  
+  - schema: "personal_data_schema"
+    table: "fct_stock_prices"
+    date_column: "trading_date" 
+
+  - schema: "personal_data_schema"
+    table: "dim_stock"
+    date_column: null 
+    
+  - schema: "personal_data_schema"
+    table: "stock_metadata"
+    date_column: null 

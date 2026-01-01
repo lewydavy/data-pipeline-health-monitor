@@ -1,0 +1,21 @@
+# Secrets (CRITICAL)
+.env
+
+# Python compilation garbage
+__pycache__/
+*.py[cod]
+
+# Virtual Environment
+venv/
+.venv/
+
+# Local Database (We don't want to push your local history)
+data/*.db
+data/*.sqlite
+
+# Mac OS garbage (if you work on Mac later)
+.DS_Store
+
+# IDE settings (Optional)
+.vscode/
+.idea/
